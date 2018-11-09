@@ -9,7 +9,7 @@
    * [keywish-Hummer-bot-v2.0](https://github.com/keywish/product_ZH/wiki/Keywish-hummer-bot-v2.0-%E4%B8%AD%E6%96%87)  
    * [keywish-Mini-balance-car](https://github.com/keywish/product_ZH/wiki/keywish-mini-balance-car-%E4%B8%AD%E6%96%87%E7%89%88)  
    * [keywish-Panther-tank](https://github.com/keywish/product_ZH/wiki/keywish-panther-tank)  
-   * [keywish-Beetle-bot](https://github.com/keywish/keywish-beetle-bot/wiki/keywish-beetle-bot-%E4%B8%AD%E6%96%87%E7%89%88) 
+   * [keywish-Beetle-bot](https://github.com/keywish/product_ZH/wiki/keywish-beetle-bot-%E4%B8%AD%E6%96%87%E7%89%88) 
    * [Keywish-Aurora-Racing](https://github.com/keywish/Aurora-Racing/wiki/Aurora-Racing-%E4%B8%AD%E6%96%87%E7%89%88)   
 ## 开发套件类
    * keywish-arduino-nano-kit
