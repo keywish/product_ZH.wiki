@@ -1,4 +1,4 @@
-[Wiki 中文版](https://github.com/keywish/product_ZH)  
+[Wiki 中文版](https://github.com/keywish/product_ZH/wiki)  
 [Wiki For English Version](https://github.com/keywish/product_EN/wiki) 
 
 ##  产品介绍视频链接
