@@ -5,7 +5,7 @@
 *  [亚马逊旗舰店](https://www.amazon.com/Keywish/b/ref=w_bl_hsx_s_pa_web_16058461011?ie=UTF8&node=16058461011&field-lbr_brands_browse-bin=Keywish)
 
 ## 智能车类
-   * [keywish-Hummer-bot](https://github.com/keywish/keywish-hummer-bot/wiki/Hummer-bot-%E4%B8%AD%E6%96%87%E7%89%88WiKi)  
+   * [keywish-Hummer-bot](https://github.com/keywish/product_ZH/wiki/Keywish-Hummer-bot-%E4%B8%AD%E6%96%87%E7%89%88)  
    * [keywish-Hummer-bot-v2.0](https://github.com/keywish/keywish-hummer-bot-v2.0/wiki/Keywish-hummer-bot-v2.0%E4%B8%AD%E6%96%87)  
    * [keywish-Mini-balance-car](https://github.com/keywish/keywish-mini-balance-car/wiki/keywish-mini-balance-car%E4%B8%AD%E6%96%87%E7%89%88)  
    * [keywish-Panther-tank](https://github.com/keywish/keywish-panther-tank/wiki/Keywish-Panther-tank-%E4%B8%AD%E6%96%87%E7%89%88)  
