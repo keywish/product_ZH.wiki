@@ -1,21 +1,6 @@
+[Wiki 中文版](https://github.com/keywish/product_ZH)  
+[Wiki For English Version](https://github.com/keywish/product_EN/wiki) 
 
-# 智能车类
-   * [keywish-Hummer-bot](https://github.com/keywish/keywish-hummer-bot/wiki/Hummer-bot-%E4%B8%AD%E6%96%87%E7%89%88WiKi)  
-   * [keywish-Hummer-bot-v2.0](https://github.com/keywish/keywish-hummer-bot-v2.0/wiki/Keywish-hummer-bot-v2.0%E4%B8%AD%E6%96%87)  
-   * [keywish-Mini-balance-car](https://github.com/keywish/keywish-mini-balance-car/wiki/keywish-mini-balance-car%E4%B8%AD%E6%96%87%E7%89%88)  
-   * [keywish-Panther-tank](https://github.com/keywish/keywish-panther-tank/wiki/Keywish-Panther-tank-%E4%B8%AD%E6%96%87%E7%89%88)  
-   * [keywish-Beetle-bot](https://github.com/keywish/keywish-beetle-bot/wiki/keywish-beetle-bot-%E4%B8%AD%E6%96%87%E7%89%88) 
-   * [Keywish-Aurora-Racing](https://github.com/keywish/Aurora-Racing/wiki/Aurora-Racing-%E4%B8%AD%E6%96%87%E7%89%88)   
-# 开发套件类
-   * keywish-arduino-nano-kit
-   * keywish-arduino-rfid-kit
-   * keywish-arduino-uno-kit
-   * keywish-tft-lcd-touch-kit
-   * keywish-insect-robot-kit
-   * keywish-nano-super-kit
-   * keywish-arduino-mini-kit
-   * keywish-uno-starter-kit
-# 开发板类
 # 产品介绍视频链接
   ## Keywish Arduino Panther Tank
    * [元器件介绍](https://www.youtube.com/watch?v=nQKkJ7il_7U)
