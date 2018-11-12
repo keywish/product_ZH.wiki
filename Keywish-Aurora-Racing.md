@@ -32,5 +32,5 @@
 ![](https://github.com/keywish/Aurora-Racing/blob/master/Aurora_Racing_DM.jpg)
 * 资料下载地址: https://github.com/keywish/Aurora-Racing
 ###  联系我们
-* 技术支持邮箱:abbott@emakefun.com  
+* 技术支持邮箱:abbott@keywish-robot.com  
 * 售后服务邮箱: cici@keywish-robot.com  
