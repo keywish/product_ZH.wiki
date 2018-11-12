@@ -26,5 +26,5 @@
 ![](https://github.com/keywish/keywish-beetle-bot/blob/master/Image.png)
 * The latest information download address: https://github.com/keywish/keywish-beetle-bot  
 ###  联系我们
-* 技术支持邮箱: abbott@emakefun.com </br>  
+* 技术支持邮箱: abbott@keywish-robot.com </br>  
 * 售后服务邮箱: cici@keywish-robot.com</br>
