@@ -30,5 +30,5 @@
    * [速卖通](https://www.aliexpress.com/store/3269016?spm=2114.12010108.0.0.685a70b2Vw5LPp)
    * [亚马逊](https://www.amazon.com/Keywish/b/ref=w_bl_hsx_s_pa_web_16058461011?ie=UTF8&node=16058461011&field-lbr_brands_browse-bin=Keywish) 
 ##  联系我们
-   * **邮箱:** cici@keywish-robot.com  
-   * **电话:** 0755 23217903-614  
+   * **邮箱:** ken@keywish-robot.com  support@keywish-robot.com
+   * **电话:** 13242991035
